@@ -1,0 +1,9 @@
+Indeks,Nama Fitur,Status Baseline,Kromosom GA,Status GA
+0,Air temperature [K],Dipakai,0,Dibuang
+1,Process temperature [K],Dipakai,0,Dibuang
+2,Rotational speed [rpm],Dipakai,1,Terpilih
+3,Torque [Nm],Dipakai,1,Terpilih
+4,Tool wear [min],Dipakai,1,Terpilih
+5,Type_H,Dipakai,1,Terpilih
+6,Type_L,Dipakai,0,Dibuang
+7,Type_M,Dipakai,0,Dibuang
